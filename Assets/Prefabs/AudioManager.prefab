@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5263608133947840000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 691906766520432425}
+  - component: {fileID: 7330629460474235718}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &691906766520432425
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5263608133947840000}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7330629460474235718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5263608133947840000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 403909d36f29f88408aa27052429dc78, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sounds:
+  - name: Running
+    clip: {fileID: 8300000, guid: 4dcc7d43061f3624f8ee4ccbc8c4fc6e, type: 3}
+    volume: 0.262
+    space: 0
+    loop: 1
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Shot
+    clip: {fileID: 8300000, guid: a926d08b4822f5d44b5bc540be7b299b, type: 3}
+    volume: 0.422
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Reload
+    clip: {fileID: 8300000, guid: 364c4ca5d0535ac499eb38a69f5fb474, type: 3}
+    volume: 0.107
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Empty
+    clip: {fileID: 8300000, guid: c77fea43d63f5ec409529ca5fae4dd68, type: 3}
+    volume: 0.442
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Lever
+    clip: {fileID: 8300000, guid: 029b5adefabcea74c82c49284c27adda, type: 3}
+    volume: 0.161
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: City Noise
+    clip: {fileID: 8300000, guid: 8e73c48b06615b24c8c3186c327763f0, type: 3}
+    volume: 0.694
+    space: 0
+    loop: 1
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: DoorOpen
+    clip: {fileID: 8300000, guid: 1deae981b5bf49f44bfd2fb8538e6ae2, type: 3}
+    volume: 0.585
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Jump
+    clip: {fileID: 8300000, guid: d9928a9a0d3f13f4095cccb17139a286, type: 3}
+    volume: 0.299
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Hit
+    clip: {fileID: 8300000, guid: 5fd0c5945a7cb6249b2cf6c9c622243c, type: 3}
+    volume: 0.281
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Health
+    clip: {fileID: 8300000, guid: d6f7e3174a6a3e243a5912632b869521, type: 3}
+    volume: 0.471
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: MenuHover
+    clip: {fileID: 8300000, guid: 5b3c73cf5113b4748a546363fc25d660, type: 3}
+    volume: 0.377
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: MenuExit
+    clip: {fileID: 8300000, guid: 58f83d43daa44e640897513e847c0b73, type: 3}
+    volume: 0.471
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: MenuEnter
+    clip: {fileID: 8300000, guid: abd4ca25ca6a6744982bd3fb2f1a67eb, type: 3}
+    volume: 0.471
+    space: 0
+    loop: 0
+    source: {fileID: 0}
+    mixerGroup: {fileID: -282313153146407592, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  music:
+  - name: Level1
+    clip: {fileID: 8300000, guid: 6685de8f59f276e42b601af0507ecf91, type: 3}
+    volume: 0.8
+    space: 0
+    loop: 1
+    source: {fileID: 0}
+    mixerGroup: {fileID: 542771606217780705, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Level2
+    clip: {fileID: 8300000, guid: a0e7cbc5ffb5a184e9fcc56de94f4e54, type: 3}
+    volume: 0.8
+    space: 0
+    loop: 1
+    source: {fileID: 0}
+    mixerGroup: {fileID: 542771606217780705, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
+  - name: Level3
+    clip: {fileID: 8300000, guid: 63618c5b6c5684d49b220597002fc3e2, type: 3}
+    volume: 0.8
+    space: 0
+    loop: 1
+    source: {fileID: 0}
+    mixerGroup: {fileID: 542771606217780705, guid: 0118f8b533932cf46a47e57e466dd60f, type: 2}
