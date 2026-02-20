@@ -10709,9 +10709,6 @@ PrefabInstance:
       addedObject: {fileID: 8138016103877845132}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
-      insertIndex: 1
-      addedObject: {fileID: 5638818728043336188}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8402439631590129933}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
@@ -10723,12 +10720,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7478109549475147255}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 9097018940101325446}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 8973867558316576012}
   m_SourcePrefab: {fileID: 100100000, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
 --- !u!4 &100662058360489720 stripped
 Transform:
@@ -11020,28 +11011,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}
   m_PrefabInstance: {fileID: 7453683989549320824}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5638818728043336188
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7760168114751780649}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1b78790257024104b9c7313451ff937b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  rb: {fileID: 8402439631590129933}
-  slider: {fileID: 0}
-  walkSpeed: 4
-  rotationSpeed: 1000
-  jumpForce: 6
-  jumpCooldown: 1
-  whatIsGround:
-    serializedVersion: 2
-    m_Bits: 2048
-  keyImage: {fileID: 0}
 --- !u!54 &8402439631590129933
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -11193,71 +11162,6 @@ MonoBehaviour:
   - m_Rig: {fileID: 4956265469680865672}
     m_Active: 1
   m_Effectors: []
---- !u!114 &9097018940101325446
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7760168114751780649}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6d5dbd7b42ddf9446ac41f17b407f1e9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  mainCamera: {fileID: 0}
-  attackPoint: {fileID: 6166536071054926054}
-  targetPoint: {fileID: 0}
-  hitMask:
-    serializedVersion: 2
-    m_Bits: 2048
-  bulletPrefab: {fileID: 6804990658058999119, guid: 65c9f6563c561ee4e8905d1e6a32548b, type: 3}
-  reloadUI: {fileID: 0}
-  interactionUI: {fileID: 0}
-  bulletImages:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  damage: 20
-  magazineSize: 8
-  bulletsPerTap: 1
-  missDistance: 25
-  timeBetweenShots: 0
-  reloadTime: 1
-  timeBetweenShooting: 0.1
-  allowButtonHold: 0
-  muzzleFlash:
-  - {fileID: 7132643267465829829}
-  - {fileID: 6739908225922926614}
-  tracerEffect: {fileID: 1169122401077882392, guid: d086a983e83c87b40bedcf2e73527935, type: 3}
---- !u!114 &8973867558316576012
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7760168114751780649}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a9de1469330a3ca4c97489f81725e1bc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  interactionPoint: {fileID: 1974041285805454738}
-  interactionPointRadius: 0.78
-  interactableMask:
-    serializedVersion: 2
-    m_Bits: 1024
-  promptUI: {fileID: 0}
-  numFound: 0
 --- !u!4 &7796540174818975895 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8412141483892725009, guid: 77957fcf90ff9a4408b28e56e2ce68d5, type: 3}

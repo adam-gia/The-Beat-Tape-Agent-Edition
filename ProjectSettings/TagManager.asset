@@ -9,6 +9,12 @@ TagManager:
   - Wall
   - Interactable
   - HUD
+  - Goal
+  - Obstacle
+  - Checkpoint
+  - Door
+  - Wait
+  - Platform
   layers:
   - Default
   - TransparentFX
@@ -23,12 +29,12 @@ TagManager:
   - Interactable
   - Aim
   - PostProcess
-  - FrontWall
+  - Wall
   - Shooting
-  - 
-  - 
-  - 
-  - 
+  - Goal
+  - Platform
+  - Door
+  - Checkpoint
   - 
   - 
   - 

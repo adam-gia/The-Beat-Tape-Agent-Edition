@@ -1,0 +1,29 @@
+{
+    "SimpleAgent": {
+        "checkpoints": [
+            {
+                "steps": 300092,
+                "file_path": "results\\final\\SimpleAgent\\SimpleAgent-300092.onnx",
+                "reward": null,
+                "creation_time": 1771517951.95701,
+                "auxillary_file_paths": [
+                    "results\\final\\SimpleAgent\\SimpleAgent-300092.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 300092,
+            "file_path": "results\\final\\SimpleAgent.onnx",
+            "reward": null,
+            "creation_time": 1771517951.95701,
+            "auxillary_file_paths": [
+                "results\\final\\SimpleAgent\\SimpleAgent-300092.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.2.0.dev0",
+        "torch_version": "2.2.2+cu121"
+    }
+}
